@@ -1,11 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Todo List</title>
-</head>
-<body>
+@extends('layout.main')
+@section('content')
 
     <br>
     <h1>Todo List</h1>
@@ -22,6 +16,4 @@
     </ul>
 
     <button><a href="{{ url("note-list")}}">Notes</a></button>
-
-</body>
-</html>
+@endsection
